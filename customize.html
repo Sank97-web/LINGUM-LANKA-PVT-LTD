@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Orders | Lanka Woods</title>
+    <meta name="description"
+        content="Design your own custom wood furniture and decor. Handcrafted to your specifications.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wood-dark': '#2C1810',
+                        'wood-medium': '#5D4037',
+                        'wood-light': '#D7CCC8',
+                        'accent-gold': '#D4AF37',
+                        'off-white': '#FAFAFA',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA;
+            color: #2C1810;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-wood-dark tracking-tighter">LANKA<span
+                            class="text-accent-gold">WOODS</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Home</a>
+                    <a href="shop.html"
+                        class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Shop</a>
+                    <a href="customize.html" class="text-accent-gold font-bold transition-colors">Custom Orders</a>
+                    <a href="about.html" class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Our
+                        Story</a>
+                    <a href="contact.html"
+                        class="px-6 py-2 bg-wood-dark text-white rounded-full hover:bg-wood-medium transition-colors duration-300 shadow-lg hover:shadow-xl">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-wood-dark focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full z-40">
+            <div class="px-4 pt-2 pb-6 space-y-2 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">Home</a>
+                <a href="shop.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">Shop</a>
+                <a href="customize.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark bg-gray-50 rounded-md">Custom Orders</a>
+                <a href="about.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">About</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-accent-gold font-bold">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-wood-dark text-white py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Crafted Just for You</h1>
+            <p class="text-gray-300 text-lg max-w-2xl mx-auto">Your vision, our craftsmanship. Create a one-of-a-kind
+                piece that perfectly fits your space and style.</p>
+        </div>
+    </header>
+
+    <!-- Process Steps -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-wood-dark">How It Works</h2>
+                <div class="h-1 w-24 bg-accent-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-wood-light text-wood-dark rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold border-2 border-accent-gold group-hover:bg-accent-gold group-hover:text-white transition-colors duration-300">
+                        1</div>
+                    <h3 class="text-xl font-bold mb-3">Share Your Idea</h3>
+                    <p class="text-gray-600">Send us sketches, inspo photos, or dimensions.</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-wood-light text-wood-dark rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold border-2 border-accent-gold group-hover:bg-accent-gold group-hover:text-white transition-colors duration-300">
+                        2</div>
+                    <h3 class="text-xl font-bold mb-3">Consultation</h3>
+                    <p class="text-gray-600">Our artisans will review and discuss wood types and finishes.</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-wood-light text-wood-dark rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold border-2 border-accent-gold group-hover:bg-accent-gold group-hover:text-white transition-colors duration-300">
+                        3</div>
+                    <h3 class="text-xl font-bold mb-3">Creation</h3>
+                    <p class="text-gray-600">Watch your piece come to life with regular photo updates.</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-wood-light text-wood-dark rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold border-2 border-accent-gold group-hover:bg-accent-gold group-hover:text-white transition-colors duration-300">
+                        4</div>
+                    <h3 class="text-xl font-bold mb-3">Delivery</h3>
+                    <p class="text-gray-600">Securely packaged and shipped worldwide to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Form -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="bg-wood-dark py-6 px-8">
+                    <h2 class="text-2xl font-bold text-white">Start Your Project</h2>
+                    <p class="text-gray-400 text-sm">Fill out the form below to get a quote.</p>
+                </div>
+                <form class="p-8 space-y-6" id="custom-order-form">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number (with Country
+                                Code)</label>
+                            <input type="tel"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Project Type</label>
+                        <select
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all">
+                            <option>Custom Furniture piece</option>
+                            <option>Decorative Carving</option>
+                            <option>Kitchenware Set</option>
+                            <option>Bulk Order / Corporate Gift</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Wood Type
+                            (Optional)</label>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <label
+                                class="flex items-center space-x-2 border p-3 rounded-lg cursor-pointer hover:bg-gray-50">
+                                <input type="checkbox" class="form-checkbox text-accent-gold" name="wood_type"
+                                    value="teak">
+                                <span>Teak</span>
+                            </label>
+                            <label
+                                class="flex items-center space-x-2 border p-3 rounded-lg cursor-pointer hover:bg-gray-50">
+                                <input type="checkbox" class="form-checkbox text-accent-gold" name="wood_type"
+                                    value="mahogany">
+                                <span>Mahogany</span>
+                            </label>
+                            <label
+                                class="flex items-center space-x-2 border p-3 rounded-lg cursor-pointer hover:bg-gray-50">
+                                <input type="checkbox" class="form-checkbox text-accent-gold" name="wood_type"
+                                    value="ebony">
+                                <span>Ebony</span>
+                            </label>
+                            <label
+                                class="flex items-center space-x-2 border p-3 rounded-lg cursor-pointer hover:bg-gray-50">
+                                <input type="checkbox" class="form-checkbox text-accent-gold" name="wood_type"
+                                    value="other">
+                                <span>Other</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Description & Dimensions</label>
+                        <textarea rows="4"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-accent-gold focus:border-transparent outline-none transition-all"
+                            placeholder="Please describe what you have in mind. Include rough dimensions (Height x Width x Depth)."></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit"
+                            class="w-full bg-accent-gold text-wood-dark font-bold py-4 rounded-lg shadow-lg hover:bg-wood-dark hover:text-white transition-all duration-300 text-lg">Send
+                            Request</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Custom Projects Gallery -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-wood-dark mb-12 text-center">Recent Custom Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="relative group overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-80 object-cover transform transition-transform duration-500 group-hover:scale-110"
+                        alt="Custom Table">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 p-6 translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="text-white font-bold text-xl">Bespoke Dining Table</h3>
+                        <p class="text-gray-300 text-sm">Teak wood, 8-seater</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1540932296235-d84c1562b528?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-80 object-cover transform transition-transform duration-500 group-hover:scale-110"
+                        alt="Custom Chair">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 p-6 translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="text-white font-bold text-xl">Lounge Chair</h3>
+                        <p class="text-gray-300 text-sm">Scandinavian inspired</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-80 object-cover transform transition-transform duration-500 group-hover:scale-110"
+                        alt="Custom Console">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 p-6 translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="text-white font-bold text-xl">Entryway Console</h3>
+                        <p class="text-gray-300 text-sm">Carved mahogany legs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Reuse -->
+    <footer class="bg-wood-dark text-white pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="flex justify-between items-center border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 Lanka Woods. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <span class="hover:text-white cursor-pointer">Privacy Policy</span>
+                    <span class="hover:text-white cursor-pointer">Terms of Service</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

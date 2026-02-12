@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Lanka Woods</title>
+    <meta name="description" content="Browse our collection of handcrafted wooden bowls, furniture, and decor.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wood-dark': '#2C1810',
+                        'wood-medium': '#5D4037',
+                        'wood-light': '#D7CCC8',
+                        'accent-gold': '#D4AF37',
+                        'off-white': '#FAFAFA',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA;
+            color: #2C1810;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-wood-dark tracking-tighter">LANKA<span
+                            class="text-accent-gold">WOODS</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Home</a>
+                    <a href="shop.html" class="text-accent-gold font-bold transition-colors">Shop</a>
+                    <a href="customize.html"
+                        class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Custom Orders</a>
+                    <a href="about.html" class="text-wood-dark hover:text-accent-gold transition-colors font-medium">Our
+                        Story</a>
+                    <a href="contact.html"
+                        class="px-6 py-2 bg-wood-dark text-white rounded-full hover:bg-wood-medium transition-colors duration-300 shadow-lg hover:shadow-xl">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-wood-dark focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default, toggled via JS) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full z-40">
+            <div class="px-4 pt-2 pb-6 space-y-2 shadow-lg">
+                <a href="index.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">Home</a>
+                <a href="shop.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark bg-gray-50 rounded-md">Shop</a>
+                <a href="customize.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">Custom
+                    Orders</a>
+                <a href="about.html"
+                    class="block px-3 py-2 text-base font-medium text-wood-dark hover:bg-gray-50 rounded-md">About</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-accent-gold font-bold">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-wood-dark text-white py-24 md:py-32 relative overflow-hidden">
+        <div
+            class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/wood-pattern.png')]">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Our Collection</h1>
+            <p class="text-gray-300 text-lg max-w-2xl mx-auto">Discover unique pieces that tell a story. Handcrafted
+                with passion.</p>
+        </div>
+    </header>
+
+    <!-- Shop Section -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row gap-8">
+
+                <!-- Sidebar Filters -->
+                <aside class="w-full md:w-64 flex-shrink-0">
+                    <div class="sticky top-24 bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center md:block mb-4 md:mb-6">
+                            <h3 class="text-xl font-bold text-wood-dark">Filters</h3>
+                            <button class="md:hidden text-accent-gold text-sm font-bold">Clear All</button>
+                        </div>
+
+                        <!-- Categories -->
+                        <div class="mb-8">
+                            <h4 class="font-bold text-wood-medium mb-3 text-sm uppercase tracking-wide">Categories</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        All Products
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Kitchen & Dining
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Home Decor
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Furniture
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Sculptures
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Wood Type -->
+                        <div class="mb-8">
+                            <h4 class="font-bold text-wood-medium mb-3 text-sm uppercase tracking-wide">Wood Type</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Teak
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Mahogany
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Ebony
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="flex items-center cursor-pointer hover:text-accent-gold">
+                                        <input type="checkbox"
+                                            class="form-checkbox text-accent-gold rounded border-gray-300 focus:ring-accent-gold mr-2">
+                                        Jack Wood
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Price Range -->
+                        <div>
+                            <h4 class="font-bold text-wood-medium mb-3 text-sm uppercase tracking-wide">Price Range</h4>
+                            <div class="flex items-center space-x-2">
+                                <input type="number" placeholder="Min"
+                                    class="w-full px-2 py-1 border border-gray-300 rounded text-sm focus:outline-none focus:border-accent-gold">
+                                <span class="text-gray-400">-</span>
+                                <input type="number" placeholder="Max"
+                                    class="w-full px-2 py-1 border border-gray-300 rounded text-sm focus:outline-none focus:border-accent-gold">
+                            </div>
+                            <button
+                                class="w-full mt-4 bg-wood-dark text-white py-2 rounded text-sm font-bold hover:bg-wood-medium transition-colors">Apply
+                                Filters</button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Product Grid -->
+                <div class="flex-1">
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-gray-500 text-sm">Showing 12 products</span>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-gray-600 text-sm">Sort by:</span>
+                            <select
+                                class="border-gray-300 border text-sm rounded-md focus:ring-accent-gold focus:border-accent-gold py-1 pl-2 pr-8 bg-transparent">
+                                <option>Newest</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                                <option>Best Selling</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Product 1 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1616423664082-f705021e16f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Teak Serving Bowl"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div
+                                    class="absolute top-4 right-4 bg-white/90 px-3 py-1 rounded-full text-xs font-bold text-wood-dark uppercase tracking-wider">
+                                    New</div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Teak Serving Bowl</h3>
+                                <p class="text-gray-500 text-sm mb-4">Kitchen & Dining</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-accent-gold">$45.00</span>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Minimalist Vase"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Minimalist Vase</h3>
+                                <p class="text-gray-500 text-sm mb-4">Home Decor</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-accent-gold">$65.00</span>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1594553753752-9fe8d0354117?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Traditional Elephant"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Traditional Elephant</h3>
+                                <p class="text-gray-500 text-sm mb-4">Sculptures</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-accent-gold">$85.00</span>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Geometric Wall Art"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Geometric Wall Art</h3>
+                                <p class="text-gray-500 text-sm mb-4">Home Decor</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-accent-gold">$120.00</span>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Carved Coasters"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Hand-Carved Coasters</h3>
+                                <p class="text-gray-500 text-sm mb-4">Kitchen & Dining</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-accent-gold">$25.00</span>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div
+                            class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl transition-all duration-300 group">
+                            <div class="relative h-64 overflow-hidden bg-gray-200">
+                                <img src="https://images.unsplash.com/photo-1503602642458-23211144584b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                    alt="Spoon Set"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div
+                                    class="absolute top-4 left-4 bg-wood-dark px-3 py-1 rounded text-xs font-bold text-white uppercase tracking-wider">
+                                    Sale</div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-lg font-bold text-wood-dark mb-1">Kitchen Spoon Set</h3>
+                                <p class="text-gray-500 text-sm mb-4">Kitchen & Dining</p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex flex-col">
+                                        <span class="text-xs text-gray-400 line-through">$40.00</span>
+                                        <span class="text-lg font-bold text-red-500">$32.00</span>
+                                    </div>
+                                    <button
+                                        class="text-wood-dark hover:text-accent-gold font-medium text-sm underline">View
+                                        Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="mt-16 flex justify-center">
+                        <nav class="relative z-0 inline-flex rounded-md shadow-sm -space-x-px" aria-label="Pagination">
+                            <a href="#"
+                                class="relative inline-flex items-center px-2 py-2 rounded-l-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                                <span class="sr-only">Previous</span>
+                                <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                                    fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </a>
+                            <a href="#" aria-current="page"
+                                class="z-10 bg-wood-medium border-wood-medium text-white relative inline-flex items-center px-4 py-2 border text-sm font-medium">1</a>
+                            <a href="#"
+                                class="bg-white border-gray-300 text-gray-500 hover:bg-gray-50 relative inline-flex items-center px-4 py-2 border text-sm font-medium">2</a>
+                            <a href="#"
+                                class="bg-white border-gray-300 text-gray-500 hover:bg-gray-50 relative inline-flex items-center px-4 py-2 border text-sm font-medium">3</a>
+                            <a href="#"
+                                class="relative inline-flex items-center px-2 py-2 rounded-r-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                                <span class="sr-only">Next</span>
+                                <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                                    fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </a>
+                        </nav>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Reuse -->
+    <footer class="bg-wood-dark text-white pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="flex justify-between items-center border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 Lanka Woods. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <span class="hover:text-white cursor-pointer">Privacy Policy</span>
+                    <span class="hover:text-white cursor-pointer">Terms of Service</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
